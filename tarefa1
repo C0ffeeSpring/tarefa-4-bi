@@ -1,0 +1,11 @@
+<?php
+
+
+$gato;
+$burrito;
+
+$burrito = readline("Quantos burritos o senhor vai querer hoje? \n");
+
+$gato = $burrito * 4;
+
+echo"\n Em nosso restaurante os gatos são inteligentes e fazem sua comida vamos precisar de ", $gato, " gatos na cozinha";
