@@ -1,0 +1,42 @@
+<?php
+
+
+$ponto = 10;
+$rodadas ;
+$chute;
+$numero;
+$min;
+$maxi;
+
+
+$min = readline("Diga o valor minimo do numero que sera sorteado: ");
+$max = readline("\n Diga o valor maximo do numero que sera sorteado");
+
+echo" Você tem 10 pontos a cada vez que errar perde 1, se chegar a 0 perdeu";
+
+$numero = sort($min, $max); 
+
+$chute = readline("diga o valor que suspeite que seja\n");
+
+$rodadas = 1;
+if ($ponto != 0){
+while ($chute != $numero) {
+    echo" Não é esse valor";
+    $ponto = $ponto - 1;
+    $rodadas = $rodadas++;
+    $chute = readline("diga o valor que suspeite que seja \n");
+}}
+
+if ($ponto == 0) {
+    echo "\n\nVocê perdeu ";
+
+
+}
+
+if ($chute == $numero) {
+    echo "\n\nVocê ganhou, uhu ";
+}
+
+
+
+
